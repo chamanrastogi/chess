@@ -1,101 +1,791 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142638">
-  <meta name="description" content="Official details for the 2nd Maharathi International Open Classical FIDE Rated Chess Tournament, 24–28 December 2026 at Marina Dreams Banquets, New Delhi.">
-  <title>2nd Maharathi International Open Classical FIDE Rated Chess Tournament</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05201F">
+<title>Shri Sanjay Agarwal Memorial · International FIDE Rated Rapid Chess Tournament 2027</title>
+<meta name="description" content="Shri Sanjay Agarwal Memorial International FIDE Rated Rapid Chess Tournament 2027 — 2–3 January 2027, Sparsh Hotel &amp; Resort, Bareilly (UP). ₹10,00,000 prize fund, 3 IMs confirmed, 9 rounds, 25+10. Register by 31 December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Mukta:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link rel="icon" href="assets/images/logo-bareilly-shatranj.png" type="image/png">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to tournament details</a>
-  <header class="site-header" id="top">
-    <nav class="nav-wrap" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Maharathi Chess Academy tournament home"><span class="brand-name"><strong>MAHARATHI</strong><small>CHESS ACADEMY</small></span></a>
-      <div class="nav-links"><a href="#overview">Overview</a><a href="#schedule">Schedule</a><a href="#prizes">Prizes</a><a href="#registration">Registration</a><a href="#rules">Rules</a><a href="#venue">Venue</a><a href="#contact">Contact</a><a class="nav-game" href="game.html"><i class="bi bi-controller" aria-hidden="true"></i> Play chess</a></div>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="event-title">
-      <div class="hero-photo"><img src="assets/images/extracted-pdf-images/tournament-players.jpg" width="1200" height="800" alt="Players competing in a Maharathi chess tournament"></div><div class="hero-shade"></div>
-      <div class="hero-inner"><div class="sanctions" aria-label="Under the aegis of FIDE, AICF and DCA"><span>FIDE</span><span>AICF</span><span>DCA</span></div><p class="kicker">Under the aegis of FIDE, AICF &amp; DCA</p>
-        <h1 id="event-title">2nd Maharathi<br><em>International Open</em><br>Classical FIDE Rated<br>Chess Tournament</h1>
-        <p class="event-code">AICF EVENT CODE <strong>471843/DL/2026</strong></p>
-        <div class="hero-meta"><span><i class="bi bi-calendar3" aria-hidden="true"></i> 24–28 December 2026</span><span><i class="bi bi-geo-alt" aria-hidden="true"></i> Wazirpur, New Delhi</span></div>
-        <div class="hero-actions"><a class="button button-primary" href="https://circlechess.com/registration?id=51150" target="_blank" rel="noopener">Register for the tournament <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><a class="button button-secondary" href="2nd-Maharathi-Classical-December-Updated-1.pdf" target="_blank" rel="noopener">Read the brochure <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i></a></div>
+
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+<!-- ================= Navigation ================= -->
+<nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="#top" aria-label="Shri Sanjay Agarwal Memorial — back to top">
+      <span class="brand-piece" aria-hidden="true">♞</span>
+      <span class="brand-text">
+        <span class="brand-name">Sanjay Agarwal Memorial</span>
+        <span class="brand-sub">FIDE Rated Rapid · 2027</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="#prizes">Prizes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#registration">Register</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rules">Rules</a></li>
+        <li class="nav-item"><a class="nav-link" href="#venue">Venue</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link nav-play" href="game.html">♞ Play Arena</a></li>
+        <li class="nav-item"><button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode"><i class="bi bi-moon-stars" aria-hidden="true"></i></button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= Hero ================= -->
+<header class="hero" id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <span class="hero-orb hero-orb--a"></span>
+    <span class="hero-orb hero-orb--b"></span>
+    <div class="hero-pieces">
+      <span class="hero-piece hero-piece--1">♞</span>
+      <span class="hero-piece hero-piece--2">♜</span>
+      <span class="hero-piece hero-piece--3">♛</span>
+      <span class="hero-piece hero-piece--4">♝</span>
+      <span class="hero-piece hero-piece--5">♟</span>
+      <span class="hero-piece hero-piece--6">♚</span>
+    </div>
+    <div class="hero-floor"><div class="hero-floor-grid"></div></div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-set">
+        <span class="marquee-item"><b>New Year 2027</b> — A Grand Chess Celebration</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>₹10,00,000</b> Grand Prize Fund</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>3 International Masters</b> Confirmed</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>31 December 2026</b> Registration Deadline</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>Complimentary Lunch</b> on Both Days</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>9 Rounds</b> · FIDE Rated Rapid · 25+10</span><span class="marquee-sep">♟</span>
       </div>
-      <div class="hero-prize"><small>Total prize fund</small><strong>₹12,12,000</strong><span>120+ cash prizes · 45+ trophies · 95+ medals</span></div><div class="hero-index" aria-hidden="true">MCA / 2026</div>
-    </section>
-    <div class="affiliation-strip"><span>Organised by</span><strong>Maharathi Chess Academy</strong><span class="strip-rule"></span><span>New Delhi, India</span></div>
-
-    <section class="section" id="overview">
-      <div class="section-head"><div><p class="eyebrow">The tournament</p><h2>Play. Compete.<br><em>Excel.</em></h2></div><p class="section-intro">A nine-round international classical open with a professional playing experience, organised by Maharathi Chess Academy.</p></div>
-      <div class="highlight-grid"><article class="highlight"><span class="highlight-mark" aria-hidden="true">₹</span><strong>₹12,12,000</strong><span>Total cash prize fund</span></article><article class="highlight"><span class="highlight-mark"><i class="bi bi-trophy" aria-hidden="true"></i></span><strong>45+</strong><span>Premium trophies</span></article><article class="highlight"><span class="highlight-mark"><i class="bi bi-award" aria-hidden="true"></i></span><strong>95+</strong><span>Medals</span></article><article class="highlight"><span class="highlight-mark"><i class="bi bi-cash-coin" aria-hidden="true"></i></span><strong>120+</strong><span>Cash prizes</span></article></div>
-      <div class="overview-detail"><img src="assets/images/extracted-pdf-images/young-chess-players.jpg" width="1000" height="700" alt="Young chess players participating in a Maharathi tournament" loading="lazy"><div><p class="eyebrow">Highlights of Maharathi Chess Tournaments</p><h3>A professional playing experience.</h3><ul class="feature-list"><li>E-certificates for all participants</li><li>On-time start and well-disciplined schedule</li><li>Dedicated, experienced organising team</li><li>Food facility available on a chargeable basis</li><li>Cloak room facility available</li><li>Photography and videography</li></ul></div></div>
-    </section>
-
-    <section class="section schedule-section" id="schedule">
-      <div class="section-head"><div><p class="eyebrow">24–28 December 2026</p><h2>Round by<br><em>round.</em></h2></div><p class="section-intro">Nine rounds across five days, followed by prize distribution. Times are as printed in the brochure.</p></div>
-      <div class="table-wrap"><table><caption class="visually-hidden">Tournament schedule</caption><thead><tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Session</th></tr></thead><tbody>
-        <tr><td>24 Dec 2026</td><td>09:45</td><td>Players meeting</td></tr><tr><td>24 Dec 2026</td><td>10:00</td><td>Round 1</td></tr><tr><td>24 Dec 2026</td><td>15:00</td><td>Round 2</td></tr><tr><td>25 Dec 2026</td><td>10:00</td><td>Round 3</td></tr><tr><td>25 Dec 2026</td><td>15:00</td><td>Round 4</td></tr><tr><td>26 Dec 2026</td><td>10:00</td><td>Round 5</td></tr><tr><td>26 Dec 2026</td><td>15:00</td><td>Round 6</td></tr><tr><td>27 Dec 2026</td><td>10:00</td><td>Round 7</td></tr><tr><td>27 Dec 2026</td><td>15:00</td><td>Round 8</td></tr><tr><td>28 Dec 2026</td><td>09:30</td><td>Round 9</td></tr><tr><td>28 Dec 2026</td><td>16:00</td><td>Prize distribution</td></tr>
-      </tbody></table></div>
-    </section>
-
-    <section class="section prizes-section" id="prizes">
-      <div class="section-head"><div><p class="eyebrow">Cash prize fund · ₹12,12,000</p><h2>Reward every<br><em>good game.</em></h2></div><p class="section-intro">Prize categories and amounts follow the tournament brochure. Amounts are in Indian rupees.</p></div>
-      <div class="prize-group"><div class="prize-group-title"><h3>Main &amp; rating category prizes</h3><span>Amounts in INR</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Rank</th><th scope="col">Main</th><th scope="col">1601–1800</th><th scope="col">1400–1600</th><th scope="col">Unrated</th><th scope="col">Female</th></tr></thead><tbody>
-        <tr><th scope="row">1st</th><td>₹71,000</td><td>₹51,000</td><td>₹51,000</td><td>₹25,000</td><td>₹16,000</td></tr><tr><th scope="row">2nd</th><td>₹45,000</td><td>₹35,000</td><td>₹35,000</td><td>₹17,000</td><td>₹9,500</td></tr><tr><th scope="row">3rd</th><td>₹30,000</td><td>₹20,000</td><td>₹20,000</td><td>₹13,500</td><td>₹7,500</td></tr><tr><th scope="row">4th</th><td>₹21,000</td><td>₹7,500</td><td>₹7,500</td><td>₹7,500</td><td>₹6,100</td></tr><tr><th scope="row">5th</th><td>₹16,500</td><td>₹7,500</td><td>₹7,500</td><td>₹7,500</td><td>₹6,000</td></tr><tr><th scope="row">6th–10th</th><td>₹9,900</td><td>₹6,400</td><td>₹6,400</td><td>₹6,200</td><td>₹6,000</td></tr><tr><th scope="row">11th–30th</th><td>₹6,500</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-      </tbody></table></div></div>
-      <div class="prize-columns">
-        <div class="prize-group"><div class="prize-group-title"><h3>Special category prizes</h3><span>Amounts in INR</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Rank</th><th scope="col">Delhi</th><th scope="col">Veteran 55+</th><th scope="col">Specially abled</th><th scope="col">Best Maharathi Chess Academy</th></tr></thead><tbody><tr><th scope="row">1st</th><td>₹8,100</td><td>₹8,100</td><td>₹8,100</td><td>₹8,100</td></tr><tr><th scope="row">2nd</th><td>₹7,100</td><td>₹7,100</td><td>₹7,100</td><td>₹7,100</td></tr><tr><th scope="row">3rd</th><td>₹6,300</td><td>₹6,300</td><td>₹6,300</td><td>₹6,300</td></tr></tbody></table></div></div>
-        <div class="prize-group"><div class="prize-group-title"><h3>Age group prizes · mixed</h3><span>Amounts in INR</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Rank</th><th scope="col">Under 10</th><th scope="col">Under 12</th><th scope="col">Under 14</th><th scope="col">Under 16</th></tr></thead><tbody><tr><th scope="row">1st</th><td>₹15,000</td><td>₹15,000</td><td>₹15,000</td><td>₹15,000</td></tr><tr><th scope="row">2nd</th><td>₹9,000</td><td>₹9,000</td><td>₹9,000</td><td>₹9,000</td></tr><tr><th scope="row">3rd</th><td>₹7,000</td><td>₹7,000</td><td>₹7,000</td><td>₹7,000</td></tr><tr><th scope="row">4th</th><td>₹6,100</td><td>₹6,100</td><td>₹6,100</td><td>₹6,100</td></tr><tr><th scope="row">5th–10th</th><td>₹5,500</td><td>₹5,500</td><td>₹5,500</td><td>₹5,500</td></tr></tbody></table></div></div>
+      <div class="marquee-set">
+        <span class="marquee-item"><b>New Year 2027</b> — A Grand Chess Celebration</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>₹10,00,000</b> Grand Prize Fund</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>3 International Masters</b> Confirmed</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>31 December 2026</b> Registration Deadline</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>Complimentary Lunch</b> on Both Days</span><span class="marquee-sep">♟</span>
+        <span class="marquee-item"><b>9 Rounds</b> · FIDE Rated Rapid · 25+10</span><span class="marquee-sep">♟</span>
       </div>
-      <div class="award-note"><div><strong>Additional awards</strong><span>Four youngest kid awards: two boys and two girls. Best Academy and Best School: trophies and four medals for first and second place.</span></div><div><strong>Academy &amp; school scoring</strong><span>Average points of the top four players count toward Best Academy and Best School.</span></div></div>
-    </section>
+    </div>
+  </div>
 
-    <section class="section registration-section" id="registration">
-      <div class="section-head"><div><p class="eyebrow">Join the field</p><h2>Registration<br><em>details.</em></h2></div><p class="section-intro">Entry fees, registration requirements and the official entry link.</p></div>
-      <div class="registration-layout"><div class="registration-main"><div class="prize-group-title"><h3>Entry fee structure</h3><span>Per player · INR</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Fee period</th><th scope="col">Dates</th><th scope="col">Fee</th></tr></thead><tbody><tr><th scope="row">1st early bird</th><td>Until 31 July 2026</td><td>₹4,500</td></tr><tr><th scope="row">2nd early bird</th><td>1–31 August 2026</td><td>₹5,000</td></tr><tr><th scope="row">3rd early bird</th><td>1–30 September 2026</td><td>₹5,250</td></tr><tr><th scope="row">4th early bird</th><td>1–31 October 2026</td><td>₹5,500</td></tr><tr><th scope="row">5th early bird</th><td>1–30 November 2026</td><td>₹5,750</td></tr><tr><th scope="row">Normal fee</th><td>1–13 December 2026</td><td>₹6,000</td></tr><tr><th scope="row">Late fee</th><td>14–20 December 2026</td><td>₹6,500</td></tr></tbody></table></div>
-        <div class="entry-notes"><h3>Registration conditions</h3><ul><li>Entry fee is free for GM, IM, WGM and WIM.</li><li>Ten free entries (five boys and five girls) for underprivileged MCD School children, as per DCA regulations.</li><li>Late fee applies from 14 December. Last date of entry is 20 December 2026.</li><li>Requests to waive entry or late fees will not be entertained.</li><li>Entry fee is non-refundable.</li></ul><a class="button button-primary" href="https://circlechess.com/registration?id=51150" target="_blank" rel="noopener">Open registration form <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
-      </div><aside class="registration-aside"><div class="aside-label">Registration partner</div><h3>Circle Chess</h3><p>Register online through Circle Chess, the registration partner listed in the brochure.</p><a class="text-link" href="https://circlechess.com/registration?id=51150" target="_blank" rel="noopener">Go to registration <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><div class="aside-divider"></div><div class="aside-label">AICF registration</div><p>Indian participants must be registered with AICF for 2026–27.</p><a class="text-link" href="https://prs.aicf.in/" target="_blank" rel="noopener">Renew AICF registration</a><a class="text-link" href="https://prs.aicf.in/new-register" target="_blank" rel="noopener">New AICF registration</a><div class="aside-divider"></div><div class="aside-label">DCA registration</div><p>Delhi players must be registered with DCA for 2026–27.</p><a class="text-link" href="https://www.delhichess.com/" target="_blank" rel="noopener">Visit Delhi Chess Association</a><div class="aside-divider"></div><div class="aside-label">Scan to register</div><img class="registration-qr" src="assets/images/extracted-pdf-images/registration-qr.jpg" width="135" height="135" alt="QR code for Circle Chess tournament registration" loading="lazy"><p class="qr-caption">Circle Chess registration</p><div class="aside-divider"></div><div class="aside-label">WhatsApp group</div><img class="whatsapp-qr" src="assets/images/extracted-pdf-images/whatsapp-community-qr.png" width="150" height="150" alt="QR code to join the tournament WhatsApp group" loading="lazy"><p class="qr-caption">2nd Maharathi Classical &amp; Below 1800 FIDE Rated Chess Tournament 2026–27</p></aside></div>
-    </section>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-logos" aria-label="Tournament partners">
+          <img src="assets/images/logo-fide.png" alt="FIDE">
+          <img src="assets/images/logo-neelkamal.png" alt="Neel Kamal Prakashan">
+          <img src="assets/images/logo-aicf.png" alt="All India Chess Federation">
+          <img src="assets/images/logo-kreeda-bharti.png" alt="Kreeda Bharti">
+          <img src="assets/images/logo-up-chess.png" alt="UP Chess Sports Association">
+          <img src="assets/images/logo-bareilly-shatranj.png" alt="Bareilly Shatranj Association">
+          <img src="assets/images/logo-focus-netralaya.png" alt="Focus Netralaya">
+        </div>
 
-    <section class="section conditions-section" id="conditions"><div class="section-head"><div><p class="eyebrow">Tournament format</p><h2>Playing<br><em>conditions.</em></h2></div><p class="section-intro">Eligibility, format and clock settings from the brochure.</p></div><div class="condition-grid"><article><span>01</span><h3>Eligibility</h3><p>Indian players of all ratings, professional or amateur, are eligible. International players must have a valid FIDE ID under their national federation or a licensed FIDE ID under the FIDE flag before registration. No age limit. Organisers may accept or reject entries without assigning a reason.</p></article><article><span>02</span><h3>System of play</h3><p>Nine rounds, conducted according to the latest FIDE Laws of Chess with Swiss Manager.</p></article><article><span>03</span><h3>Time control</h3><p>90 minutes plus 30 seconds increment from move one.</p></article><article><span>04</span><h3>Default time</h3><p>The default time is 30 minutes.</p></article></div></section>
+        <p class="hero-kicker"><span class="live-dot" aria-hidden="true"></span>Event code 495857 · Bareilly, Uttar Pradesh</p>
+        <h1 class="hero-title">Shri Sanjay Agarwal Memorial <span>International FIDE Rated Rapid Chess Tournament 2027</span></h1>
+        <p class="hero-lede">Welcome 2027 with a grand chess celebration — two days, nine FIDE-rated rapid rounds and a ₹10,00,000 prize fund in the heart of Bareilly.</p>
 
-    <section class="section rules-section" id="rules"><div class="section-head"><div><p class="eyebrow">Please read before entering</p><h2>Rules &amp;<br><em>regulations.</em></h2></div><p class="section-intro">All 17 rules transcribed from the supplied brochure. Open an item to read it.</p></div><div class="rules-list">
-      <details><summary><span>01</span> Discipline</summary><p>Any player or parent who disrupts the decorum of the tournament will face exclusion from the tournament.</p></details>
-      <details><summary><span>02</span> Appeals committee</summary><p>A five-member appeals committee, including two reserves, will be formed before the start of the tournament.</p></details>
-      <details><summary><span>03</span> Protests</summary><p>A protest against the Chief Arbiter’s decision must be submitted in writing with a ₹5,000 protest fee within 15 minutes of the incident. The fee is refunded if the appeal is upheld; otherwise it is forfeited.</p></details>
-      <details><summary><span>04</span> Electronic devices</summary><p>Electronic devices and wristwatches of all kinds are not allowed in the playing arena.</p></details>
-      <details><summary><span>05</span> Withdrawals</summary><p>A player may withdraw at any stage after informing the Chief Arbiter in writing.</p></details>
-      <details><summary><span>06</span> Tiebreaks</summary><p>Buchholz Cut-1; Buchholz; Sonneborn–Berger; direct encounter; greater number of wins including forfeits; greater number of wins with Black.</p></details>
-      <details><summary><span>07</span> Age category prizes</summary><p>Players are eligible only for prizes in their own age category, not higher age categories.</p></details>
-      <details><summary><span>08</span> Proof of date of birth</summary><p>Organisers may request proof of date of birth for category prizes. By registering, players agree to provide proof if requested.</p></details>
-      <details><summary><span>09</span> Best female prizes</summary><p>Best female prizes are awarded only to female participants. There is no age limit.</p></details>
-      <details><summary><span>10</span> Best veteran prizes</summary><p>Eligible players must have completed 55 years of age on 31 December 2025.</p></details>
-      <details><summary><span>11</span> Best specially-abled prizes</summary><p>Players with a disability of 40% or above will be considered.</p></details>
-      <details><summary><span>12</span> Prize money</summary><p>Prize money will not be shared. A player receives only one, higher prize. Applicable Indian Income Tax Act and TDS rules apply.</p></details>
-      <details><summary><span>13</span> Prize money transfer</summary><p>Winners will be asked to submit a cancelled bank cheque and prescribed format to reduce transfer errors. Prize money will be transferred in 7 to 20 working days.</p></details>
-      <details><summary><span>14</span> Entry fee</summary><p>Entry fee is non-refundable.</p></details>
-      <details><summary><span>15</span> Accommodation</summary><p>Players must make their own accommodation arrangements.</p></details>
-      <details><summary><span>16</span> Food</summary><p>Snacks, breakfast and lunch are available on a chargeable basis.</p></details>
-      <details><summary><span>17</span> Photography and videography</summary><p>Photography and videography will take place at this public event. By entering the venue and participating, players and spectators grant the organisers permission to record, use, publish and broadcast their images for event-related promotion, publicity and media without further consent or compensation.</p></details>
-    </div></section>
+        <div class="hero-pills">
+          <span class="pill pill--gold">♛ ₹10,00,000 prize fund</span>
+          <span class="pill">★ 3 International Masters confirmed</span>
+          <span class="pill">♟ 9 rounds · 25+10</span>
+        </div>
 
-    <section class="venue-section" id="venue"><div class="venue-heading"><p class="eyebrow">Wazirpur, New Delhi</p><h2>At the<br><em>venue.</em></h2><p>Marina Dreams Banquets<br>Wazirpur, New Delhi</p><a class="button button-primary" href="https://maps.app.goo.gl/qLDChqHKFo9zESLVA?g_st=ic" target="_blank" rel="noopener">Open Google Maps <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><div class="metro-note"><i class="bi bi-train-front" aria-hidden="true"></i> Nearest metro: Shalimar Bagh · Pink Line</div></div><div class="venue-gallery"><figure><img src="assets/images/extracted-pdf-images/venue-exterior.jpg" width="1200" height="800" alt="Exterior of Marina Dreams Banquets" loading="lazy"><figcaption>Marina Dreams Banquets · Exterior</figcaption></figure><figure><img src="assets/images/extracted-pdf-images/venue-interior.png" width="1200" height="800" alt="Interior of Marina Dreams Banquets" loading="lazy"><figcaption>The playing venue · Interior</figcaption></figure></div></section>
-    <section class="hotel-section"><div class="hotel-heading"><p class="eyebrow">Plan your stay</p><h2>Nearby hotels</h2><p>Distances from the venue. These options are for reference; players should review and book independently.</p></div><div class="hotel-list"><div><strong>Hotel Dev Palace</strong><span>750 m</span></div><div><strong>Hotel Mystique Melange</strong><span>1.4 km</span></div><div><strong>Hotel 24 Star Inn</strong><span>1.5 km</span></div><div><strong>Red Coral · Netaji Subhash Palace Metro</strong><span>1.6 km</span></div><div><strong>Hotel Golden Keys Inn</strong><span>2.1 km</span></div><div><strong>Hotel Luxury Inn</strong><span>2.1 km</span></div></div></section>
+        <div class="hero-actions">
+          <a class="cta cta--gold cta--lg" href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">Register now <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="cta cta--outline cta--lg" href="game.html">Play the 3D arena <span aria-hidden="true">♞</span></a>
+          <a class="cta cta--ghost cta--lg" href="https://drive.google.com/file/d/1mWsTWkc4MCdLc5jX6Pk8dYLJ2ikYZdwV/view?usp=drivesdk" target="_blank" rel="noopener">Tournament brochure</a>
+        </div>
 
-    <section class="section contact-section" id="contact"><div class="section-head"><div><p class="eyebrow">Need assistance?</p><h2>Contact the<br><em>organisers.</em></h2></div><p class="section-intro">Registration, general queries and technical support.</p></div>
-      <div class="contact-table-wrap"><table class="contact-table"><thead><tr><th scope="col">Name / support</th><th scope="col">Purpose</th><th scope="col">Contact</th></tr></thead><tbody><tr><th scope="row">Circle Chess online support</th><td>Registration support</td><td><a href="tel:+919518339178">+91 95183 39178</a></td></tr><tr><th scope="row">Vivek Gupta</th><td>Registration</td><td><a href="tel:+919990583113">+91 99905 83113</a></td></tr><tr><th scope="row">Parbindra Mani Verma</th><td>General queries</td><td><a href="tel:+919717130205">+91 97171 30205</a></td></tr><tr><th scope="row">Shardul Sharma, IA</th><td>Technical matters</td><td><a href="tel:+917709012353">+91 77090 12353</a></td></tr><tr><th scope="row">Rupesh Kumar, IA</th><td>Technical matters</td><td><a href="tel:+919650013204">+91 96500 13204</a></td></tr><tr><th scope="row">Atul Mishra, IA</th><td>Technical matters</td><td><a href="mailto:mishraatul150@gmail.com">mishraatul150@gmail.com</a></td></tr><tr><th scope="row">Vishnu Sharma</th><td>Organizing secretary</td><td><a href="tel:+919140188683">+91 91401 88683</a></td></tr><tr><th scope="row">Gaurav Sharma</th><td>Tournament director</td><td><a href="tel:+918377063136">+91 83770 63136</a></td></tr></tbody></table></div>
-      <div class="contact-photos"><img src="assets/images/extracted-pdf-images/organizers-awards.jpg" width="1000" height="700" alt="Maharathi Chess Academy organisers with tournament awards" loading="lazy"><img src="assets/images/extracted-pdf-images/young-chess-players.jpg" width="1000" height="700" alt="Young participants at a Maharathi Chess Academy event" loading="lazy"></div>
-      <div class="social-links"><a href="https://maharathichess.com/" target="_blank" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i> maharathichess.com</a><a href="mailto:maharathichesstournaments@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> maharathichesstournaments@gmail.com</a><span><i class="bi bi-instagram" aria-hidden="true"></i> MAHARATHICHESSACADEMY</span><span><i class="bi bi-facebook" aria-hidden="true"></i> MAHA Chess Tournament’s</span></div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="footer-brand"><span class="brand-name"><strong>MAHARATHI</strong><small>CHESS ACADEMY</small></span></div><p>2nd Maharathi International Open Classical FIDE Rated Chess Tournament</p><p class="footer-meta">24–28 December 2026 · Marina Dreams Banquets, Wazirpur, New Delhi</p><div class="footer-bottom"><span>Under the aegis of FIDE, AICF &amp; DCA</span><a href="#top">Back to top ↑</a><a href="game.html">Play chess</a></div></footer>
+        <dl class="hero-details">
+          <div><dt>Dates</dt><dd>Sat 2 – Sun 3 January 2027</dd></div>
+          <div><dt>Venue</dt><dd>Sparsh Hotel &amp; Resort, Pilibhit Bypass Road, Bareilly (UP)</dd></div>
+        </dl>
+        <p class="hero-aegis">Under the aegis of All India Chess Federation · UP Chess Sports Association · Bareilly Shatranj Association</p>
+        <p class="hero-org">Organised by <strong>Neel Kamal Prakashan · Kreeda Bharti, Bareilly · Focus Netralaya, Bareilly</strong></p>
+      </div>
+
+      <aside class="hero-side" aria-label="Tournament at a glance" data-tilt data-tilt-max="6">
+        <figure class="portrait">
+          <img src="assets/images/sanjay-agarwal.jpg" alt="Shri Sanjay Agarwal" width="420" height="494">
+          <figcaption>In loving memory of <strong>Shri Sanjay Agarwal</strong></figcaption>
+        </figure>
+        <div class="stamp" aria-hidden="true">3 IMs<br>confirmed</div>
+        <div class="hero-facts">
+          <div class="fact"><span>Grand prize fund</span><strong>₹10,00,000</strong></div>
+          <div class="fact"><span>1st prize</span><strong>₹60,000</strong></div>
+          <div class="fact"><span>International Masters</span><strong>3 confirmed</strong></div>
+          <div class="fact"><span>Lunch · both days</span><strong>Complimentary</strong></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Signature: dual chess clock -->
+    <div class="clock-band" role="group" aria-label="Tournament countdown clocks">
+      <div class="clock clock--deadline">
+        <p class="clock-label">Registration clock</p>
+        <div class="clock-digits" id="clockDeadline" aria-hidden="true">
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">days</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">hrs</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">min</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">sec</span></span>
+        </div>
+        <p class="clock-sub" id="deadlineSub">Closes 31 December 2026 · 11:59 PM IST</p>
+      </div>
+      <div class="clock-knob" aria-hidden="true">♟</div>
+      <div class="clock clock--rounds">
+        <p class="clock-label">First move clock</p>
+        <div class="clock-digits" id="clockRounds" aria-hidden="true">
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">days</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">hrs</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">min</span></span>
+          <span class="clock-cell"><span class="clock-num">—</span><span class="clock-unit">sec</span></span>
+        </div>
+        <p class="clock-sub" id="roundsSub">Round 1 · 2 January 2027 · 10:00 AM IST</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= Overview ================= -->
+<section class="section section--light" id="overview" aria-labelledby="overview-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">02 &amp; 03 January 2027 · Bareilly, Uttar Pradesh</p>
+      <h2 class="sec-title" id="overview-title">A grand New Year celebration of chess</h2>
+      <p class="sec-lede">A two-day international FIDE-rated rapid tournament held in memory of Shri Sanjay Agarwal — welcoming players from across the country to nine rounds, a ₹10,00,000 prize fund and a warm Bareilly welcome.</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat stat--gold" data-tilt data-tilt-max="8"><strong>₹10,00,000</strong><span>Grand prize fund</span></div>
+      <div class="stat" data-tilt data-tilt-max="8"><strong>3 IMs</strong><span>International Masters confirmed</span></div>
+      <div class="stat" data-tilt data-tilt-max="8"><strong>9</strong><span>FIDE-rated rapid rounds</span></div>
+      <div class="stat" data-tilt data-tilt-max="8"><strong>25+10</strong><span>Time control from move 1</span></div>
+      <div class="stat" data-tilt data-tilt-max="8"><strong>150 · 88</strong><span>Trophies · cash prizes</span></div>
+    </div>
+
+    <div class="split">
+      <img class="feature-photo zoomable" src="assets/images/catalog-page-9.jpg" alt="Highlights from a previous edition of the chess tournament" loading="lazy">
+      <div>
+        <h3 class="title-md">Competitive chess in a player-friendly setting</h3>
+        <p class="sec-lede">Big prizes, great competition and a national-level chess experience.</p>
+        <ul class="check-list">
+          <li>150 trophies and 88 cash prizes across main, rating, age and special categories</li>
+          <li>Complimentary lunch for all players on both days</li>
+          <li>Certificates for all players</li>
+          <li>Air-conditioned playing halls with comfortable seating and hygienic washrooms</li>
+          <li>Separate air-conditioned waiting hall for parents and accompanying persons</li>
+          <li>3 International Masters confirmed in the field</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Play the arena ================= -->
+<section class="section section--dark" id="play" aria-labelledby="play-title">
+  <div class="container">
+    <div class="playband">
+      <div>
+        <header class="sec-head">
+          <p class="sec-kicker">Warm-up · Free in your browser</p>
+          <h2 class="sec-title" id="play-title">Sharpen your game on the 3D board</h2>
+          <p class="sec-lede">Before Bareilly, warm up in the Grandmaster Arena — a cinematic 3D chessboard with an AI opponent, three material themes and full move notation.</p>
+        </header>
+        <ul class="play-chips">
+          <li>AI opponent · 4 levels</li>
+          <li>3 board themes</li>
+          <li>Blitz, rapid &amp; classical clocks</li>
+          <li>Hints · undo · PGN export</li>
+        </ul>
+      </div>
+      <div class="play-cta">
+        <div class="arena-stage" aria-hidden="true">
+          <div class="arena-board">
+            <i class="a"></i><i></i><i class="a"></i><i></i>
+            <i></i><i class="a"></i><i></i><i class="a"></i>
+            <i class="a"></i><i></i><i class="a"></i><i></i>
+            <i></i><i class="a"></i><i></i><i class="a"></i>
+            <b class="arena-pc arena-pc--1">♞</b>
+            <b class="arena-pc arena-pc--2">♟</b>
+            <b class="arena-pc arena-pc--3">♛</b>
+          </div>
+        </div>
+        <a class="cta cta--gold cta--lg" href="game.html">Open the 3D Chess Arena <span aria-hidden="true">→</span></a>
+        <p class="play-note">No sign-up needed. Practice games stay on this device.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Schedule ================= -->
+<section class="section section--paper" id="schedule" aria-labelledby="schedule-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Saturday &amp; Sunday · 9 rounds</p>
+      <h2 class="sec-title" id="schedule-title">Schedule of the event</h2>
+      <p class="sec-lede">Time control: 25 minutes + 10 seconds increment from move 1. Default time (walk-over) is 15 minutes.</p>
+    </header>
+
+    <div class="table-tools">
+      <div class="search-field">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="scheduleSearch">Search the schedule</label>
+        <input id="scheduleSearch" type="search" placeholder="Search schedule — e.g. Round 3">
+      </div>
+      <span class="table-hint">All times as printed in the official catalogue</span>
+    </div>
+
+    <div class="table-wrap">
+      <table class="tbl tbl--scoresheet sortable-table" id="scheduleTable">
+        <thead>
+          <tr>
+            <th scope="col" data-sort="0">Date</th>
+            <th scope="col" data-sort="1">Day</th>
+            <th scope="col" data-sort="2">Time</th>
+            <th scope="col" data-sort="3">Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">9:00 am</td><td class="t-event">Inauguration &amp; Technical Meeting</td></tr>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">10:00 am</td><td class="t-event t-event--round">Round 1</td></tr>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">12:00 pm</td><td class="t-event t-event--round">Round 2</td></tr>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">2:00 pm</td><td class="t-event t-event--round">Round 3</td></tr>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">4:00 pm</td><td class="t-event t-event--round">Round 4</td></tr>
+          <tr><td>02/01/2027</td><td>Saturday</td><td class="t-time">6:00 pm</td><td class="t-event t-event--round">Round 5</td></tr>
+          <tr><td>03/01/2027</td><td>Sunday</td><td class="t-time">9:00 am</td><td class="t-event t-event--round">Round 6</td></tr>
+          <tr><td>03/01/2027</td><td>Sunday</td><td class="t-time">11:00 am</td><td class="t-event t-event--round">Round 7</td></tr>
+          <tr><td>03/01/2027</td><td>Sunday</td><td class="t-time">1:00 pm</td><td class="t-event t-event--round">Round 8</td></tr>
+          <tr><td>03/01/2027</td><td>Sunday</td><td class="t-time">3:00 pm</td><td class="t-event t-event--round">Round 9</td></tr>
+          <tr><td>03/01/2027</td><td>Sunday</td><td class="t-time">7:00 pm</td><td class="t-event">Prize Distribution</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>Both days:</strong> complimentary lunch for all players. Accompanying persons can book lunch for both days at ₹500.</p>
+  </div>
+</section>
+
+<!-- ================= Prizes ================= -->
+<section class="section section--dark" id="prizes" aria-labelledby="prizes-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">₹10,00,000 prize fund · 150 trophies · 88 cash prizes</p>
+      <h2 class="sec-title" id="prizes-title">Prize structure</h2>
+      <p class="sec-lede">Cash awards and trophies as printed in the tournament catalogue. A player qualifying for more than one prize is considered for the higher prize only.</p>
+    </header>
+
+    <article class="prize-card">
+      <div class="prize-head"><h3>Main prizes</h3><span>₹ + Trophy</span></div>
+      <div class="podium">
+        <div class="podium-item podium-item--first" data-tilt data-tilt-max="8"><span>1st prize</span><strong>₹60,000</strong><small>+ Trophy</small></div>
+        <div class="podium-item" data-tilt data-tilt-max="8"><span>2nd prize</span><strong>₹50,000</strong><small>+ Trophy</small></div>
+        <div class="podium-item" data-tilt data-tilt-max="8"><span>3rd prize</span><strong>₹40,000</strong><small>+ Trophy</small></div>
+      </div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th scope="col">Rank</th><th scope="col">Prize</th><th scope="col">Rank</th><th scope="col">Prize</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>₹60,000 + Trophy</td><th scope="row">16</th><td>₹6,000 + Trophy</td></tr>
+            <tr><th scope="row">2</th><td>₹50,000 + Trophy</td><th scope="row">17</th><td>₹6,000 + Trophy</td></tr>
+            <tr><th scope="row">3</th><td>₹40,000 + Trophy</td><th scope="row">18</th><td>₹6,000 + Trophy</td></tr>
+            <tr><th scope="row">4</th><td>₹25,000 + Trophy</td><th scope="row">19</th><td>₹6,000 + Trophy</td></tr>
+            <tr><th scope="row">5</th><td>₹15,000 + Trophy</td><th scope="row">20</th><td>₹6,000 + Trophy</td></tr>
+            <tr><th scope="row">6</th><td>₹12,000 + Trophy</td><th scope="row">21</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">7</th><td>₹11,000 + Trophy</td><th scope="row">22</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">8</th><td>₹10,000 + Trophy</td><th scope="row">23</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">9</th><td>₹10,000 + Trophy</td><th scope="row">24</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">10</th><td>₹10,000 + Trophy</td><th scope="row">25</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">11</th><td>₹7,000 + Trophy</td><th scope="row">26</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">12</th><td>₹7,000 + Trophy</td><th scope="row">27</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">13</th><td>₹7,000 + Trophy</td><th scope="row">28</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">14</th><td>₹7,000 + Trophy</td><th scope="row">29</th><td>₹5,000 + Trophy</td></tr>
+            <tr><th scope="row">15</th><td>₹7,000 + Trophy</td><th scope="row">30</th><td>₹5,000 + Trophy</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="prize-card">
+      <div class="prize-head"><h3>Rating category prizes</h3><span>Each category · ₹ + Trophy</span></div>
+      <div class="duo">
+        <div class="table-wrap">
+          <table class="tbl">
+            <thead><tr><th scope="col">Rank</th><th scope="col">Rating 1400–1550</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>₹40,000 + Trophy</td></tr>
+              <tr><th scope="row">2</th><td>₹30,000 + Trophy</td></tr>
+              <tr><th scope="row">3</th><td>₹20,000 + Trophy</td></tr>
+              <tr><th scope="row">4</th><td>₹10,000 + Trophy</td></tr>
+              <tr><th scope="row">5</th><td>₹7,000 + Trophy</td></tr>
+              <tr><th scope="row">6</th><td>₹6,000 + Trophy</td></tr>
+              <tr><th scope="row">7–10</th><td>₹5,000 + Trophy each</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table class="tbl">
+            <thead><tr><th scope="col">Rank</th><th scope="col">Rating 1551–1700</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>₹40,000 + Trophy</td></tr>
+              <tr><th scope="row">2</th><td>₹30,000 + Trophy</td></tr>
+              <tr><th scope="row">3</th><td>₹20,000 + Trophy</td></tr>
+              <tr><th scope="row">4</th><td>₹10,000 + Trophy</td></tr>
+              <tr><th scope="row">5</th><td>₹7,000 + Trophy</td></tr>
+              <tr><th scope="row">6</th><td>₹6,000 + Trophy</td></tr>
+              <tr><th scope="row">7–10</th><td>₹5,000 + Trophy each</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </article>
+
+    <article class="prize-card">
+      <div class="prize-head"><h3>Distinguished category prizes</h3><span>₹ + Trophy (T.)</span></div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th scope="col">Rank</th><th scope="col">Unrated</th><th scope="col">Best Bareilly</th><th scope="col">Best Female</th><th scope="col">Veteran (55+)</th><th scope="col">Divyang</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>₹40,000 + T.</td><td>₹15,000 + T.</td><td>₹15,000 + T.</td><td>₹15,000 + T.</td><td>₹10,000 + T.</td></tr>
+            <tr><th scope="row">2</th><td>₹25,000 + T.</td><td>₹10,000 + T.</td><td>₹10,000 + T.</td><td>₹10,000 + T.</td><td>₹7,000 + T.</td></tr>
+            <tr><th scope="row">3</th><td>₹15,000 + T.</td><td>₹7,000 + T.</td><td>₹7,000 + T.</td><td>₹7,000 + T.</td><td>₹5,000 + T.</td></tr>
+            <tr><th scope="row">4</th><td>₹7,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>Trophy</td></tr>
+            <tr><th scope="row">5</th><td>₹6,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>Trophy</td></tr>
+            <tr><th scope="row">6–10</th><td>₹5,000 + T. each</td><td>Trophy</td><td>Trophy</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="prize-card">
+      <div class="prize-head"><h3>Age category prizes</h3><span>Under 7, 9, 11, 13 &amp; 15</span></div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th scope="col">Rank</th><th scope="col">Under-7</th><th scope="col">Under-9</th><th scope="col">Under-11</th><th scope="col">Under-13</th><th scope="col">Under-15</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>₹10,000 + T.</td><td>₹10,000 + T.</td><td>₹10,000 + T.</td><td>₹10,000 + T.</td><td>₹10,000 + T.</td></tr>
+            <tr><th scope="row">2</th><td>₹7,000 + T.</td><td>₹7,000 + T.</td><td>₹7,000 + T.</td><td>₹7,000 + T.</td><td>₹7,000 + T.</td></tr>
+            <tr><th scope="row">3</th><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td><td>₹5,000 + T.</td></tr>
+            <tr><th scope="row">4–10</th><td>Trophy</td><td>Trophy</td><td>Trophy</td><td>Trophy</td><td>Trophy</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="prize-card">
+      <div class="prize-head"><h3>Special awards</h3><span>Positions 1–3 · Trophy</span></div>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead><tr><th scope="col">Category</th><th scope="col">Award</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Best Bareilly School</th><td>Trophy</td></tr>
+            <tr><th scope="row">All Over India Best School</th><td>Trophy</td></tr>
+            <tr><th scope="row">All Over India Best Academy</th><td>Trophy</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= Registration ================= -->
+<section class="section section--light" id="registration" aria-labelledby="registration-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Entry fees · payment · registration</p>
+      <h2 class="sec-title" id="registration-title">Register for the tournament</h2>
+      <p class="sec-lede">Entries close on 31 December 2026. Late entries are accepted with a ₹500 late fee — confirm your entry today.</p>
+    </header>
+
+    <div class="deadline-bar">
+      <div>
+        <h3>Registration deadline: 31 December 2026</h3>
+        <p>Registration with late fees is open. <strong>Don't wait until the last moment — confirm your entry today.</strong></p>
+      </div>
+      <a class="cta cta--vermilion" href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">Register now <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="fee-cards">
+      <div class="fee-card fee-card--accent" data-tilt data-tilt-max="6"><span>Bareilly players</span><strong>₹4,500</strong><small>Current slab · after 10 Dec</small></div>
+      <div class="fee-card" data-tilt data-tilt-max="6"><span>Other city players</span><strong>₹5,500</strong><small>Current slab · includes ₹500 late fee</small></div>
+      <div class="fee-card" data-tilt data-tilt-max="6"><span>International Masters</span><strong>₹3,000</strong><small>Current slab · after 10 Dec</small></div>
+      <div class="fee-card" data-tilt data-tilt-max="6"><span>Grandmasters</span><strong>Free</strong><small>All slabs</small></div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="tbl">
+        <thead>
+          <tr><th scope="col">Category</th><th scope="col">Till 10 Oct</th><th scope="col">11 Oct – 10 Dec</th><th scope="col">After 10 Dec</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">All players</th><td class="t-num">₹4,500</td><td class="t-num">₹5,000</td><td class="t-num">₹5,500 <span class="t-tag">includes ₹500 late fee</span></td></tr>
+          <tr><th scope="row">Bareilly players</th><td class="t-num">₹3,500</td><td class="t-num">₹4,000</td><td class="t-num">₹4,500</td></tr>
+          <tr><th scope="row">Veteran (born 1971 or before)</th><td class="t-num">₹4,000</td><td class="t-num">₹4,500</td><td class="t-num">₹5,000</td></tr>
+          <tr><th scope="row">Divyang</th><td class="t-num">₹4,000</td><td class="t-num">₹4,500</td><td class="t-num">₹5,000</td></tr>
+          <tr><th scope="row">International Master (IM)</th><td class="t-num">₹2,500</td><td class="t-num">₹2,500</td><td class="t-num">₹3,000</td></tr>
+          <tr><th scope="row">Grandmaster (GM)</th><td class="t-num">Free</td><td class="t-num">Free</td><td class="t-num">Free</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>Please note:</strong> entry fees once paid are not refundable under any circumstances. The ₹500 late fee applies to entries after 10 December 2026.</p>
+
+    <div class="reg-grid">
+      <div>
+        <div class="panel">
+          <h3>How to enter</h3>
+          <ol class="steps">
+            <li><div><strong>Fill the registration form</strong><span>Open the Google Form and add the player's details, date of birth and FIDE ID (if rated).</span></div></li>
+            <li><div><strong>Pay the entry fee</strong><span>Use the official payment QR or the Canara Bank account below. Payments made in cash or to any other account are not accepted.</span></div></li>
+            <li><div><strong>Confirm with the registration desk</strong><span>Need help? Call or WhatsApp <a href="tel:7451995009">Anoop Kumar — 7451995009</a> or <a href="tel:9717130205">Prabindra Mani Verma — 9717130205</a>.</span></div></li>
+          </ol>
+          <div class="panel-actions">
+            <a class="cta cta--dark" href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">Open registration form <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+            <a class="cta cta--line" href="https://drive.google.com/file/d/1mWsTWkc4MCdLc5jX6Pk8dYLJ2ikYZdwV/view?usp=drivesdk" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Tournament brochure</a>
+          </div>
+          <div class="share-row">
+            <span><i class="bi bi-envelope" aria-hidden="true"></i> Official email: <a href="mailto:nkplife@gmail.com">nkplife@gmail.com</a></span>
+            <span><i class="bi bi-link-45deg" aria-hidden="true"></i> Form: <a href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">forms.gle/E67gAFH8g87Jt9Yq7</a></span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Payment details</h3>
+          <p>All payments are valid only through the official QR code or this bank account. Payments via any other account or in cash will not be accepted.</p>
+          <dl class="bank-list">
+            <dt>Account name</dt><dd>Neel Kamal Prakashan</dd>
+            <dt>Account number</dt><dd>1795201004132</dd>
+            <dt>IFSC</dt><dd>CNRB0001795</dd>
+            <dt>Bank</dt><dd>Canara Bank, Rohtas Nagar, Delhi 32</dd>
+          </dl>
+          <p class="verify-note">Verify the payment details with the organisers before transferring funds.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel">
+          <h3>Scan &amp; register</h3>
+          <div class="qr-grid">
+            <div class="qr-item">
+              <h4>Google Form</h4>
+              <img class="qr-image zoomable" src="assets/images/registration-qr.jpg" alt="QR code for the Google registration form" loading="lazy">
+            </div>
+            <div class="qr-item">
+              <h4>Payment QR</h4>
+              <img class="qr-image zoomable" src="assets/images/payment-qr.jpg" alt="Payment QR code" loading="lazy">
+            </div>
+            <div class="qr-item">
+              <h4>WhatsApp group</h4>
+              <img class="qr-image zoomable" src="assets/images/whatsapp-qr.jpg" alt="Chess players WhatsApp group QR code" loading="lazy">
+            </div>
+          </div>
+          <p class="verify-note">Tap any QR code to enlarge it.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Registration desk</h3>
+          <p>For registration and assistance, call or WhatsApp:</p>
+          <ul class="desk-list">
+            <li><div><strong>Anoop Kumar</strong><small>Tournament Secretary</small></div><a href="tel:7451995009">7451995009</a></li>
+            <li><div><strong>Prabindra Mani Verma</strong><small>Registration Head</small></div><a href="tel:9717130205">9717130205</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Rules ================= -->
+<section class="section section--paper" id="rules" aria-labelledby="rules-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Tournament information</p>
+      <h2 class="sec-title" id="rules-title">Rules &amp; regulations</h2>
+    </header>
+
+    <div class="card-grid">
+      <article class="rule-card">
+        <h3>Eligibility</h3>
+        <ol>
+          <li>Open tournament: any Indian player, rated or unrated, is eligible to participate.</li>
+          <li>Any international player with a valid FIDE ID is eligible to participate.</li>
+          <li>No age limit or rating restrictions for participation.</li>
+        </ol>
+      </article>
+      <article class="rule-card">
+        <h3>System of play</h3>
+        <p>The tournament will be conducted as per FIDE Laws of Chess and the FIDE Swiss system with 9 rounds.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Time control</h3>
+        <p>25 minutes + 10 seconds increment from move 1.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Default time (walk-over time)</h3>
+        <p>The default time will be 15 minutes.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Protests</h3>
+        <p>Protests, if any, against the decision of the Chief Arbiter shall be made in writing with a protest fee of ₹3,000 within 15 minutes of the occurrence of the incident to the Appeals Committee. The protest fee will be refunded if the appeal is upheld.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Appeals committee</h3>
+        <p>A five-member Appeals Committee shall be formed. No member can vote on a dispute involving a player from their own side; in such cases, the reserve takes their place on the committee.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Withdrawal</h3>
+        <p>A player can withdraw at any stage of the event after informing the Chief Arbiter in writing.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Tie break</h3>
+        <p>Buchholz cut 1, Buchholz, SB Direct Encounter, greater number of wins (including forfeit points), greater number of wins with black.</p>
+      </article>
+      <article class="rule-card">
+        <h3>Electronic devices</h3>
+        <p>All electronic devices, including wrist watches of any kind, are not allowed in the playing hall.</p>
+      </article>
+      <article class="rule-card">
+        <h3>UPCSA registration</h3>
+        <p>UPCSA registration is mandatory for all UP players. <a href="https://www.upchess.org/register.php" target="_blank" rel="noopener">Register with UPCSA</a>.</p>
+      </article>
+      <article class="rule-card">
+        <h3>AICF registration</h3>
+        <p>AICF registration is mandatory to participate. Not registered yet? Use the <a href="https://prs.aicf.in/new-register" target="_blank" rel="noopener">AICF new registration</a>.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= General instructions ================= -->
+<section class="section section--light" id="instructions" aria-labelledby="instructions-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Before you travel</p>
+      <h2 class="sec-title" id="instructions-title">General instructions</h2>
+    </header>
+
+    <div class="stack">
+      <div class="panel">
+        <h3>Entry fees &amp; cancellation</h3>
+        <p>Entry fees are as mentioned in the entry-fee table. Late fees of ₹500 are charged after 10 December 2026. Entry fees once paid will not be refunded under any circumstances.</p>
+      </div>
+      <div class="panel">
+        <h3>Prizes &amp; documents</h3>
+        <p>All prizes are in Indian Rupees. Players qualifying for more than one prize are considered for the higher prize only. Latest Indian Income Tax Act TDS rules will apply. Players should submit the necessary documents (PAN / Aadhaar card) for TDS compliance at the time of prize distribution.</p>
+      </div>
+      <div class="panel">
+        <h3>Food</h3>
+        <p>Players will be provided complimentary lunch on both days. Accompanying persons can pay ₹500 for lunch for 2 days.</p>
+      </div>
+      <div class="panel">
+        <h3>Accommodation</h3>
+        <ul>
+          <li>Players are requested to arrange their accommodation themselves.</li>
+          <li>Rooms at the venue are available on a triple-sharing basis at an additional cost of ₹2,000 per person, subject to availability and allocated on a first-come, first-served basis.</li>
+          <li>Rooms within a one-kilometre radius of the venue are available on a triple-sharing basis at an additional charge of ₹1,500 per person.</li>
+          <li>The organizers are not responsible for any accommodation options.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Committee ================= -->
+<section class="section section--dark" id="committee" aria-labelledby="committee-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">People behind the event</p>
+      <h2 class="sec-title" id="committee-title">Organising committee</h2>
+    </header>
+
+    <div class="people">
+      <div class="person">
+        <span>Director</span>
+        <strong>Dr. Mohit Agarwal</strong>
+      </div>
+      <div class="person">
+        <span>Organizer</span>
+        <strong>Dr. Shiv Ram Sharma</strong>
+        <a href="tel:9897019073">9897019073</a>
+      </div>
+      <div class="person">
+        <span>President</span>
+        <strong>Dr. Shashank Mishra</strong>
+      </div>
+      <div class="person">
+        <span>Secretary</span>
+        <strong>Anoop Kumar</strong>
+        <a href="tel:7451995009">7451995009</a>
+      </div>
+    </div>
+
+    <div class="chief-bar">
+      <span>Chief Arbiter</span>
+      <strong>IA Lalit Kapoor</strong>
+      <a href="tel:7417545589">7417545589</a>
+    </div>
+
+    <div class="panel mt-3">
+      <h3>Senior advisors &amp; chess patrons</h3>
+      <div class="two-col">
+        <div><strong>Kranti Kumar Gupta</strong><span>Senior Citizen</span></div>
+        <div><strong>Avinash Sharma</strong><span>Former State Champion</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Contact ================= -->
+<section class="section section--light" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Need assistance?</p>
+      <h2 class="sec-title" id="contact-title">For assistance, contact</h2>
+    </header>
+
+    <div class="table-wrap">
+      <table class="tbl tbl--contact">
+        <thead>
+          <tr><th scope="col">Role</th><th scope="col">Name</th><th scope="col">Phone</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Tournament Secretary</th><td>Anoop Kumar</td><td><a href="tel:7451995009">7451995009</a></td></tr>
+          <tr><th scope="row">Registration Head</th><td>Prabindra Mani Verma</td><td><a href="tel:9717130205">9717130205</a></td></tr>
+          <tr><th scope="row">Registration</th><td>Jitendra Rajpoot</td><td><a href="tel:9719713370">9719713370</a></td></tr>
+          <tr><th scope="row">Registration</th><td>Ved Prakash</td><td><a href="tel:9536977788">9536977788</a></td></tr>
+          <tr><th scope="row">Registration</th><td>Gaurav Kumar</td><td>—</td></tr>
+          <tr><th scope="row">Coordinator</th><td>Vivek Saxena</td><td>—</td></tr>
+          <tr><th scope="row">Local Administration Support</th><td>Dr. Saumitra Sharma</td><td><a href="tel:9761894886">9761894886</a></td></tr>
+          <tr><th scope="row">Local Administration Support</th><td>Dr. Saurabh Verma</td><td><a href="tel:7017064558">7017064558</a></td></tr>
+          <tr><th scope="row">Chief Arbiter</th><td>IA Lalit Kapoor</td><td><a href="tel:7417545589">7417545589</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel mt-3">
+      <h3>Bareilly Shatranj Association</h3>
+      <div class="two-col">
+        <div><strong>Dr. Saurabh Kumar Agarwal</strong><span>Hon. President</span></div>
+        <div><strong>Mr. Ram Kishore</strong><span>Gen. Hon. Secretary</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Venue ================= -->
+<section class="section section--dark" id="venue" aria-labelledby="venue-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="sec-kicker">Venue &amp; local information</p>
+      <h2 class="sec-title" id="venue-title">Visit Bareilly</h2>
+      <p class="sec-lede">Sparsh Hotel &amp; Resort, Pilibhit Bypass Road, Bareilly — an easy drive from the airport, both railway stations and the city bus stands.</p>
+    </header>
+
+    <div class="venue-address">
+      <span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Sparsh Hotel &amp; Resort, Pilibhit Bypass Road (near Bajrang Dhaba), Bareilly, Uttar Pradesh</span>
+      <span><i class="bi bi-calendar-event" aria-hidden="true"></i> 2–3 January 2027</span>
+    </div>
+
+    <div class="venue-grid">
+      <figure class="map-figure" data-tilt data-tilt-max="4">
+        <img class="zoomable" src="assets/images/catalog-page-10.jpg" alt="Bareilly city map and local landmarks from the tournament catalogue" loading="lazy">
+      </figure>
+      <div class="panel">
+        <h3>Getting to the venue</h3>
+        <ul class="transport-list">
+          <li><span>Bareilly Airport</span><strong>Approx. 5 km</strong></li>
+          <li><span>Bareilly Junction Railway Station</span><strong>Approx. 10 km</strong></li>
+          <li><span>Izzatnagar Railway Station</span><strong>Approx. 5 km</strong></li>
+          <li><span>Satellite Bus Station</span><strong>Approx. 5 km</strong></li>
+          <li><span>Old Bus Station</span><strong>Approx. 10 km</strong></li>
+        </ul>
+        <p class="verify-note">Distances are reproduced from the tournament catalogue.</p>
+        <a class="cta cta--gold" href="https://www.google.com/maps/search/?api=1&amp;query=Sparsh+Hotel+%26+Resort%2C+Pilibhit+Bypass+Road%2C+Bareilly" target="_blank" rel="noopener">Open in Google Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <figure class="gallery-figure">
+      <h3>Highlights from the previous edition</h3>
+      <div class="gallery-frame" data-tilt data-tilt-max="3">
+        <img class="zoomable" src="assets/images/catalog-page-9.jpg" alt="Previous edition tournament photographs, awards and chess activities" loading="lazy">
+        <span class="frame-stamp" aria-hidden="true"><strong>02—03</strong><span>January 2027</span></span>
+      </div>
+    </figure>
+
+    <div class="closing">
+      <p class="closing-line">Make your first move of 2027 a winning one.</p>
+      <a class="cta cta--gold cta--lg" href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">Register now <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <p class="footer-brand">Shri Sanjay Agarwal Memorial <span>International FIDE Rated Rapid Chess Tournament 2027</span></p>
+        <p class="footer-line">2–3 January 2027 · Sparsh Hotel &amp; Resort, Pilibhit Bypass Road, Bareilly (UP)</p>
+      </div>
+      <div class="footer-actions">
+        <a class="cta cta--gold cta--sm" href="https://forms.gle/E67gAFH8g87Jt9Yq7" target="_blank" rel="noopener">Register now</a>
+        <a class="cta cta--outline cta--sm" id="shareWhatsApp" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <a class="cta cta--outline cta--sm" href="game.html">♞ 3D Chess Arena</a>
+      </div>
+    </div>
+    <div class="footer-logos" aria-label="Partners and organisers">
+      <img src="assets/images/logo-fide.png" alt="FIDE">
+      <img src="assets/images/logo-neelkamal.png" alt="Neel Kamal Prakashan">
+      <img src="assets/images/logo-aicf.png" alt="All India Chess Federation">
+      <img src="assets/images/logo-kreeda-bharti.png" alt="Kreeda Bharti">
+      <img src="assets/images/logo-up-chess.png" alt="UP Chess Sports Association">
+      <img src="assets/images/logo-bareilly-shatranj.png" alt="Bareilly Shatranj Association">
+      <img src="assets/images/logo-focus-netralaya.png" alt="Focus Netralaya">
+    </div>
+    <p class="footer-fine">Organised by Neel Kamal Prakashan · Kreeda Bharti, Bareilly · Focus Netralaya, Bareilly, under the aegis of the All India Chess Federation, UP Chess Sports Association and Bareilly Shatranj Association. Players, parents, coaches and chess academies — please share this tournament with fellow enthusiasts. Information reproduced from the official tournament catalogue; verify payment details with the organisers before transferring funds.</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="imageModalTitle">Image preview</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img id="modalImage" src="" alt="Enlarged image">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
 </body>
 </html>
